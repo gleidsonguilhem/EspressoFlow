@@ -1,0 +1,6 @@
+@EspressoFlow.CouponAPI_HostAddress = http://localhost:5279
+
+GET {{EspressoFlow.CouponAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

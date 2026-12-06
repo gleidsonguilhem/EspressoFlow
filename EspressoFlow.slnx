@@ -1,1 +1,8 @@
-<Solution />
+<Solution>
+  <Folder Name="/Frontend/">
+    <Project Path="EspressoFlow.Web/EspressoFlow.Web.csproj" />
+  </Folder>
+  <Folder Name="/Services/">
+    <Project Path="EspressoFlow.CouponAPI/EspressoFlow.CouponAPI.csproj" />
+  </Folder>
+</Solution>
