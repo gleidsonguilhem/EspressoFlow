@@ -5,4 +5,5 @@
   <Folder Name="/Services/">
     <Project Path="EspressoFlow.CouponAPI/EspressoFlow.CouponAPI.csproj" />
   </Folder>
+  <Project Path="EspressoFlow.Tests/EspressoFlow.Tests.csproj" />
 </Solution>
